@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Movie Matrix</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FFDC16; /* Cinema Red */
+            --bg: #0f0f0f;
+            --surface: #1f1f1f;
+            --text-main: #ffffff;
+            --text-dim: #b3b3b3;
+            --accent: #2d2d2d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--primary);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--primary);
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 40px;
+            background: var(--surface);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-main);
+        }
+
+        .last-updated {
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        h2 {
+            border-left: 4px solid var(--primary);
+            padding-left: 15px;
+            margin-top: 2.5rem;
+            font-size: 1.5rem;
+            color: var(--text-main);
+        }
+
+        p, li {
+            color: var(--text-dim);
+            font-size: 1.05rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: var(--accent);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+
+        .contact-btn:hover {
+            transform: scale(1.05);
+            background: #FFDC16;
+        }
+
+        @media (max-width: 768px) {
+            .container { margin: 10px; padding: 20px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#" class="logo"><i class="fas fa-film"></i> Movie Matrix</a>
+</nav>
+
+<div class="container">
+    <header>
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last Updated: December 18, 2025</p>
+    </header>
+
+    <section>
+        <p>Welcome to <strong>Movie Matrix</strong>. Your privacy is critically important to us. This policy outlines how we handle your data across our mobile application and services.</p>
+    </section>
+
+    <section>
+        <h2>1. Information Collection</h2>
+        <p>To provide a personalized cinema experience, we collect the following:</p>
+        <ul>
+            <li><strong>Personal Identifiers:</strong> Email address (via Firebase Authentication).</li>
+            <li><strong>User Content:</strong> Your custom watchlists and favorite movies.</li>
+            <li><strong>Technical Data:</strong> Device model, OS version, and app interaction logs (via Google Analytics/Crashlytics).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2. Use of Data</h2>
+        <p>We use your information to:</p>
+        <ul>
+            <li>Maintain your account and sync preferences across devices.</li>
+            <li>Analyze app performance to fix bugs and crashes.</li>
+            <li>Provide movie recommendations based on your "Favorites."</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Third-Party Services</h2>
+        <p>We partner with industry-standard providers to ensure a seamless experience:</p>
+        <div class="card">
+            <strong>Google Firebase:</strong> Used for secure login and cloud database (Firestore). <br>
+            <strong>TMDB API:</strong> We fetch metadata (posters, descriptions) from The Movie Database. <em>Note: Movie Matrix is not endorsed or certified by TMDB.</em>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. Data Retention & Deletion</h2>
+        <p>We retain your data as long as your account is active. <strong>You have the right to request data deletion at any time.</strong> To delete your account and all associated data, please contact us or use the "Delete Account" button within the App Settings.</p>
+    </section>
+
+    <section>
+        <h2>5. Content Disclaimer (18+)</h2>
+        <p>Movie Matrix displays metadata for various films. Some content may be rated R or 18+. We do not host or stream video content; we provide information for educational and entertainment purposes. Parental guidance is advised.</p>
+    </section>
+
+    <section>
+        <h2>6. Contact Us</h2>
+        <p>Have questions about your data? Reach out to our privacy officer:</p>
+        <a href="mailto:abhishekhunter641@gmail.com" class="contact-btn">
+            <i class="fas fa-envelope"></i> Email Support
+        </a>
+    </section>
+</div>
+
+<footer class="footer">
+    &copy; 2023 Movie Matrix. All rights reserved. <br>
+    Built for movie lovers, by movie lovers.
+</footer>
+
+</body>
+</html>
